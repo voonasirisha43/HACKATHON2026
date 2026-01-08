@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts House Innovation Hackathon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Hogwarts Hackathon</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#houses">Houses</a></li>
+            <li><a href="#open-innovation">Open Innovation</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#rules">Rules</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#register" class="nav-btn">Register</a></li>
+        </ul>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content">
+            <h1>Hogwarts House <br><span>Innovation Hackathon</span></h1>
+            <p class="subtitle">Where Magic, Code & Creativity Unite</p>
+            <div class="hero-btns">
+                <a href="#houses" class="btn btn-primary">Choose Your House</a>
+                <a href="#open-innovation" class="btn btn-secondary">Explore Open Innovation</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="houses" class="container">
+        <h2 class="section-title">The Four Houses</h2>
+        <div class="houses-grid">
+            <div class="house-card gryffindor" data-house="gryffindor">
+                <div class="crest">🦁</div>
+                <h3>Gryffindor</h3>
+                <p class="motto">Bravery, Daring, Chivalry</p>
+            </div>
+            <div class="house-card hufflepuff" data-house="hufflepuff">
+                <div class="crest">🦡</div>
+                <h3>Hufflepuff</h3>
+                <p class="motto">Hard Work, Patience, Loyalty</p>
+            </div>
+            <div class="house-card ravenclaw" data-house="ravenclaw">
+                <div class="crest">🦅</div>
+                <h3>Ravenclaw</h3>
+                <p class="motto">Wit, Learning, Wisdom</p>
+            </div>
+            <div class="house-card slytherin" data-house="slytherin">
+                <div class="crest">🐍</div>
+                <h3>Slytherin</h3>
+                <p class="motto">Ambition, Cunning, Leadership</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="open-innovation" class="container">
+        <div class="oi-card">
+            <div class="oi-content">
+                <div class="oi-icon">🔮</div>
+                <h2>Open Innovation House</h2>
+                <p class="oi-subtitle">Break the rules. Create your own magic.</p>
+                <ul class="oi-features">
+                    <li>No Restrictions</li>
+                    <li>Any Domain</li>
+                    <li>Any Tech</li>
+                </ul>
+                <button class="btn btn-glow" id="open-oi-modal">Enter the Void</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="container">
+        <h2 class="section-title">The Journey</h2>
+        <div class="timeline-wrap">
+            <div class="timeline-item">
+                <div class="date">Phase 1</div>
+                <h3>Registration Open</h3>
+            </div>
+            <div class="timeline-item">
+                <div class="date">Phase 2</div>
+                <h3>Idea Submission</h3>
+            </div>
+            <div class="timeline-item">
+                <div class="date">Phase 3</div>
+                <h3>Coding Phase</h3>
+            </div>
+            <div class="timeline-item">
+                <div class="date">Phase 4</div>
+                <h3>Final Presentation</h3>
+            </div>
+             <div class="timeline-item">
+                <div class="date">Phase 5</div>
+                <h3>Winners Announcement</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="rules" class="container">
+        <h2 class="section-title">Decrees & Rules</h2>
+        <div class="rules-grid">
+            <div class="rule-card">
+                <div class="icon">📜</div>
+                <p>Teams of 2-4 Wizards</p>
+            </div>
+             <div class="rule-card">
+                <div class="icon">⏳</div>
+                <p>24 Hours of Magic</p>
+            </div>
+             <div class="rule-card">
+                <div class="icon">🦄</div>
+                <p>Original Code Only</p>
+            </div>
+             <div class="rule-card">
+                <div class="icon">🤝</div>
+                <p>Respect All Houses</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="container">
+        <h2 class="section-title">Owl Post (FAQs)</h2>
+        <div class="faq-accordion">
+            <div class="faq-item">
+                <button class="faq-question">Who can participate?</button>
+                <div class="faq-answer"><p>Any student wizard or witch currently enrolled in a magical or muggle university.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Is it free?</button>
+                <div class="faq-answer"><p>Yes, participation is completely free of galleons.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Can I participate remotely?</button>
+                <div class="faq-answer"><p>Yes, you can cast your spells from anywhere in the world.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="container">
+        <h2 class="section-title">Enlist Now</h2>
+        <form class="register-form">
+            <div class="form-group">
+                <label>Wizard Name</label>
+                <input type="text" placeholder="Harry Potter" required>
+            </div>
+            <div class="form-group">
+                <label>Owl Email</label>
+                <input type="email" placeholder="harry@hogwarts.edu" required>
+            </div>
+             <div class="form-group">
+                <label>College / School</label>
+                <input type="text" placeholder="Hogwarts" required>
+            </div>
+            <div class="form-group">
+                <label>Preferred House</label>
+                <select required>
+                    <option value="" disabled selected>Select... </option>
+                    <option value="gryffindor">Gryffindor</option>
+                    <option value="hufflepuff">Hufflepuff</option>
+                    <option value="ravenclaw">Ravenclaw</option>
+                    <option value="slytherin">Slytherin</option>
+                    <option value="open">Open Innovation</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Magical Skills</label>
+                <input type="text" placeholder="Python, Joy, Levitation" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Owl</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Mischief Managed &copy; 2026</p>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-container" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div id="modal-body">
+                <!-- Dynamic Content Here -->
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
